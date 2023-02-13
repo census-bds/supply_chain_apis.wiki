@@ -1,1 +1,1 @@
-Welcome to the supply_chain_apis wiki!
+Welcome to the supply_chain_apis wiki! Have a look at the "Data Sources" section for info on the datasets we are including and hope to include in this wrapper. Have a look at "Crosswalks" for details on the crosswalks that will be required.
