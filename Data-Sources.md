@@ -19,7 +19,4 @@ https://www.census.gov/programs-surveys/cbp.html
 ## Quarterly Survey of Plant Capacity
 https://www.census.gov/programs-surveys/qpc.html
 
-## NAICS Concordance Files
-https://www.census.gov/naics/?68967
-Different survey years use different NAICS codes. We use these concordance files to harmonize all codes to 2022.
 
